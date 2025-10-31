@@ -97,6 +97,14 @@ The API will be available at `http://localhost:8000`
 - `GET /pk-energy/cer/population-clusters` - Population cluster data
 - `GET /pk-energy/visualization/config` - Map visualization configuration
 
+### General Infrastructure
+- `GET /pk-energy/tiles/{layer_group}/{z}/{x}/{y}.png` - Tile serving for map layers
+
+### PK Energy Infrastructure
+- `GET /pk-energy/infrastructure/gaps` - Infrastructure gaps analysis
+- `GET /pk-energy/population-clusters` - Population cluster analytics
+- `GET /pk-energy/analytics/population-clusters` - Population cluster statistics
+
 ### Health Check
 - `GET /healthcheck` - Application health status
 
@@ -145,8 +153,13 @@ cer-dashboard-backend/
 ├── routers/
 │   ├── __init__.py
 │   ├── auth.py           # Authentication endpoints
-│   └── cer_infrastructure.py  # CER dashboard endpoints
-└── README.md             # This file
+│   ├── cer_infrastructure.py  # CER dashboard endpoints
+│   ├── general.py        # General infrastructure endpoints
+│   └── pk_energy_infrastructure.py  # PK Energy infrastructure endpoints
+└── utils/
+    ├── __init__.py
+    ├── cache.py          # Multi-level caching utilities
+    └── tile_utils.py     # Tile coordinate utilities
 ```
 
 ## License
