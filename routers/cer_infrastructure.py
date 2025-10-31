@@ -991,7 +991,7 @@ async def get_visualization_config(current_user: dict = Depends(require_permissi
                         },
                         "population_clusters": {
                             "geoserver_layer": "PK_POWER:Clusters_Centroids",
-                            "tile_url": "/pk-energy/tiles/Clusters_Centroids/{z}/{x}/{y}.png",
+                            "tile_url": "/tiles/Clusters_Centroids/{z}/{x}/{y}.png",
                             "wms_params": {
                                 "format": "image/png",
                                 "transparent": "true"

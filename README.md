@@ -98,7 +98,8 @@ The API will be available at `http://localhost:8000`
 - `GET /pk-energy/visualization/config` - Map visualization configuration
 
 ### General Infrastructure
-- `GET /pk-energy/tiles/{layer_group}/{z}/{x}/{y}.png` - Tile serving for map layers
+- `GET /tiles/{layer_group}/{z}/{x}/{y}.png` - Generic tile serving for map layers (accessible from any dashboard)
+- `GET /pk-energy/tiles/{layer_group}/{z}/{x}/{y}.png` - Tile serving for map layers (backward compatibility)
 
 ### PK Energy Infrastructure
 - `GET /pk-energy/infrastructure/gaps` - Infrastructure gaps analysis
